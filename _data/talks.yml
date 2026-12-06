@@ -24,7 +24,8 @@ index:
     title: 'An approximate Tutte-decomposition for arbitrary connectivity',
     date: '8th October 2026',
     place: 'G-SCOP Grenoble',
-    seminar: 'Séminaire de Mathématiques Discrètes'
+    seminar: 'Séminaire de Mathématiques Discrètes',
+    slides: 'grenoble-2026.pdf'
 }
 - {
     title: 'A Tutte-type canonical decomposition of 3- and 4-connected graphs',
