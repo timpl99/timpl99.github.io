@@ -24,8 +24,7 @@ coauthors:
     url: 'https://wozmit.github.io/'
   }
 - { short: 'tamitegama',
-    name: 'Youri Tamitegama',
-    url: 'https://www.maths.ox.ac.uk/people/youri.tamitegama'
+    name: 'Youri Tamitegama'
   }
 - { short: 'bourneuf',
     name: 'Romain Bourneuf',

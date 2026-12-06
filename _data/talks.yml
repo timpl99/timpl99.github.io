@@ -4,6 +4,7 @@ index:
     date: '4th December 2026',
     place: 'University of Bordeaux',
     seminar: 'Graphs & Optimization seminar',
+    slides: 'bordeaux-2026.pdf',
     selected: true
 }
 - {
@@ -42,6 +43,7 @@ index:
     date: '30th October 2025',
     place: 'Bertinoro',
     seminar: 'Bertinoro Workshop on Algorithms and Graphs',
+    slides: 'bertinoro-2025.pdf',
     selected: true
 }
 - {

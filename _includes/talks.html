@@ -13,6 +13,9 @@
         <p>
           {{ item.seminar }} - {{ item.date }} - {{ item.place }}<br>
           <i>{{ item.title }}</i>
+          {% if item.slides and item.slides != '' %}
+            (<a href="{{ '/assets/slides/' | append: item.slides | relative_url }}" class="link">Slides</a>)
+          {% endif %}
         </p>
       {% endif %}
     {% endfor %}
