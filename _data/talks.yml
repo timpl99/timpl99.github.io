@@ -1,5 +1,12 @@
 index:
 - {
+    title: 'An approximate cactus-decomposition for vertex-connectivity',
+    date: '4th December 2026',
+    place: 'University of Bordeaux',
+    seminar: 'Graphs & Optimization seminar',
+    selected: true
+}
+- {
     title: 'A Tutte-type canonical decomposition of 3- and 4-connected graphs',
     date: '17-20th November 2026',
     place: 'Université Clermont Auvergne',
@@ -41,8 +48,7 @@ index:
     title: 'A Tutte-type canonical decomposition of 3- and 4-connected graphs',
     date: '10th October 2025',
     place: 'University of Bordeaux',
-    seminar: 'Graphs & Optimization seminar',
-    selected: true
+    seminar: 'Graphs & Optimization seminar'
 }
 - {
     title: 'A Tutte-type canonical decomposition of 4-connected graphs',
