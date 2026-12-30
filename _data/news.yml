@@ -1,9 +1,11 @@
 ---
 upcoming:
-  - description: Research visit with <a href="https://www.labri.fr/perso/mbonamy/" class="link">Marthe Bonamy</a> in Bordeaux (France)
-    duration: Nov 30 - Dec 8, 2026
+  - description: Keynote speaker at the workshop Graphs, Algorithms and Machine Learning (<a href="https://gaml-workshop.org/" class="link">GAML</a>) in Cala Millor (<a href="https://gaml-workshop.org/Keynotes.html" class="link">link</a>)
+    duration: Nov 30 - Dec 7, 2026
 
 past:
+  - description: Research visit with <a href="https://www.labri.fr/perso/mbonamy/" class="link">Marthe Bonamy</a> in Bordeaux (France)
+    duration: Nov 30 - Dec 7, 2026
   - description: participant at the 28e Journées Graphes et Algorithmes (<a href="https://jga2026.sciencesconf.org/" class="link">JGA 2026</a>) in Clermont-Ferrand (France)
     duration: Nov 17-20, 2026
   - description: starting a postdoc position with <a href="https://oc.g-scop.grenoble-inp.fr/esperet/" class="link">Louis Esperet</a> in Grenoble
